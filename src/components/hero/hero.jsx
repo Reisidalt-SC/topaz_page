@@ -23,7 +23,7 @@ function Hero(){
         </div>
         <div className="right_area">
             <div className="image_container">
-                <img src={honeyJars} alt="hero img" />
+                <img src={honeyJars} alt="Potes de mel puro artesanal Topaz Honey" decoding="async" />
             </div>
             <div className="hero_informations">
                 <div className="information_field">

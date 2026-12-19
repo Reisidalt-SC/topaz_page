@@ -13,11 +13,13 @@ import Order from './components/order/order'
 import Contact from './components/contact/contact'
 import Doubts from './components/doubts/doubts'
 import Footer from './components/footer/footer'
+import ScrollEffects from './components/scrollEffects/scrollEffects'
 
 function App() {
 
   return (
     <>
+      <ScrollEffects />
       <Header />
       <div className='box_wrapper'>
         <Hero/>

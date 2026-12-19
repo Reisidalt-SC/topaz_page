@@ -19,9 +19,9 @@ function Footer() {
                             <br />1985, com amor, tradição e respeito à natureza.
                         </p>
                         <div className="social_grid">
-                            <a href=""><i className="bi bi-instagram"></i></a>
-                            <a href=""><i className="bi bi-envelope"></i></a>
-                            <a href=""><i className="bi bi-facebook"></i></a>
+                            <a href="" aria-label="Instagram da Topaz Honey"><i className="bi bi-instagram" aria-hidden="true"></i></a>
+                            <a href="" aria-label="Enviar e-mail para Topaz Honey"><i className="bi bi-envelope" aria-hidden="true"></i></a>
+                            <a href="" aria-label="Facebook da Topaz Honey"><i className="bi bi-facebook" aria-hidden="true"></i></a>
                         </div>
                     </div>
                     <div className="fast_links">

@@ -26,7 +26,7 @@ function Doubts() {
       </div>
       <div className="accordions_grid">
         <div className={`accordion ${activeIndex === 0 ? "active" : ""}`}>
-          <button id="accordion_button" onClick={() => toggleAccordion(0)}>
+          <button id="accordion_button" type="button" aria-expanded={activeIndex === 0} onClick={() => toggleAccordion(0)}>
             De onde vêm os ingredientes?
             <span>
               <i className="bi bi-caret-down"></i>
@@ -43,7 +43,7 @@ function Doubts() {
           </div>
         </div>
         <div className={`accordion ${activeIndex === 1 ? "active" : ""}`}>
-          <button id="accordion_button" onClick={() => toggleAccordion(1)}>
+          <button id="accordion_button" type="button" aria-expanded={activeIndex === 1} onClick={() => toggleAccordion(1)}>
             Qual é o prazo de entrega?
             <span>
               <i className="bi bi-caret-down"></i>
@@ -60,7 +60,7 @@ function Doubts() {
           </div>
         </div>
         <div className={`accordion ${activeIndex === 2 ? "active" : ""}`}>
-          <button id="accordion_button" onClick={() => toggleAccordion(2)}>
+          <button id="accordion_button" type="button" aria-expanded={activeIndex === 2} onClick={() => toggleAccordion(2)}>
             Vocês trabalham com revenda?
             <span>
               <i className="bi bi-caret-down"></i>
@@ -77,7 +77,7 @@ function Doubts() {
           </div>
         </div>
         <div className={`accordion ${activeIndex === 3 ? "active" : ""}`}>
-          <button id="accordion_button" onClick={() => toggleAccordion(3)}>
+          <button id="accordion_button" type="button" aria-expanded={activeIndex === 3} onClick={() => toggleAccordion(3)}>
             Os produtos possuem certificação orgânica?
             <span>
               <i className="bi bi-caret-down"></i>

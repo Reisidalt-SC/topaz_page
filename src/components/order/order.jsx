@@ -36,7 +36,7 @@ function addProduct() {
                             <option value="">Mel com Infusões - R$ 52</option>
                             <option value="">Kits Presenteáveis - R$ 120</option>
                         </select>
-                        <button className="add_selectBtn" onClick={addProduct()}><i className="bi bi-plus"></i></button>
+                        <button className="add_selectBtn" aria-label="Adicionar produto ao pedido" onClick={addProduct()}><i className="bi bi-plus" aria-hidden="true"></i></button>
                     </div>
                     <ul className="order_list">
                         <li>
@@ -45,10 +45,10 @@ function addProduct() {
                                 <span>R$ 120 x 1 = R$ 120</span>
                             </div>
                             <div className="order_buttons">
-                                <button className="order_minus"><i className="bi bi-dash"></i></button>
+                                <button className="order_minus" aria-label="Diminuir quantidade"><i className="bi bi-dash" aria-hidden="true"></i></button>
                                 <span id="order_index">1</span>
-                                <button id="order_plus"><i className="bi bi-plus"></i></button>
-                                <button id="order_delect"><i className="bi bi-trash-fill"></i></button>
+                                <button id="order_plus" aria-label="Aumentar quantidade"><i className="bi bi-plus" aria-hidden="true"></i></button>
+                                <button id="order_delect" aria-label="Remover item do pedido"><i className="bi bi-trash-fill" aria-hidden="true"></i></button>
                             </div>
                         </li>
                     </ul>

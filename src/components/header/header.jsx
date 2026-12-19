@@ -38,8 +38,21 @@ function Header() {
         </div>
       </div>
 
-      <div className="menu_button" onClick={() => setMenuOpen(!menuOpen)}>
-        <i className="fa-solid fa-bars"></i>
+      <div
+        className="menu_button"
+        role="button"
+        tabIndex={0}
+        aria-label={menuOpen ? "Fechar menu de navegação" : "Abrir menu de navegação"}
+        aria-expanded={menuOpen}
+        onClick={() => setMenuOpen(!menuOpen)}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            setMenuOpen(!menuOpen);
+          }
+        }}
+      >
+        <i className={`fa-solid ${menuOpen ? "fa-xmark" : "fa-bars"}`} aria-hidden="true"></i>
       </div>
 
       <nav className={`nav_bar ${menuOpen ? "active" : ""}`}>

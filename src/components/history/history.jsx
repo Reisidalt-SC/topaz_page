@@ -7,7 +7,7 @@ function History(){
         <section id="history" className="history_section">
             <div className="img_container">
                 <div className="img_field">
-                    <img src={img7} alt="history_img" />
+                    <img src={img7} alt="Tradição familiar da Topaz Honey na produção artesanal de mel" loading="lazy" decoding="async" />
                 </div>
                 <div className="img_strip">
                     <strong>40+</strong>

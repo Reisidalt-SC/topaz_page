@@ -1,69 +1,118 @@
 .beneficts_area {
-    min-height: 100vh;
+    position: relative;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            110deg,
+            rgba(64, 7, 3, 0.72) 0%,
+            rgba(64, 7, 3, 0.45) 55%,
+            rgba(64, 7, 3, 0.25) 100%
+        );
+        pointer-events: none;
+    }
 
     .beneficts_container {
-        padding: 60px 20px;
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        padding: clamp(2rem, 4vw, 3.25rem) clamp(1.25rem, 3.5vw, 2.75rem);
         display: flex;
         flex-direction: column;
-        gap: 3rem;
+        gap: 2.25rem;
         color: var(--white--font);
-        background: rgba(17, 14, 13, 0.7);
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
-        border-radius: 20px;
-        border: 1px solid rgba(255, 255, 255, 0.2);
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+        background: rgba(17, 14, 13, 0.76);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-radius: 24px;
+        border: 1px solid rgba(239, 217, 177, 0.28);
+        box-shadow: var(--shadow--strong);
 
         .section_title {
+            align-items: flex-start;
+
+            & > span {
+                align-self: flex-start;
+                background-color: var(--background--color3);
+                color: var(--red--font);
+                border-color: rgba(114, 13, 6, 0.25);
+            }
+
             .title_text {
+                text-align: left;
+
                 & h1 {
                     color: var(--background--color3);
                 }
 
                 & p {
                     color: var(--white--font);
+                    opacity: 0.94;
                 }
             }
         }
-        
+
         .beneficts_grid {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.15rem;
 
             .beneficts_field {
                 display: flex;
-                gap: 10px;
-                align-items: center;
+                gap: 1rem;
+                align-items: flex-start;
+                padding: 1rem 1.1rem;
+                border-radius: 16px;
+                background-color: rgba(255, 241, 199, 0.06);
+                border: 1px solid rgba(239, 217, 177, 0.14);
+                transition:
+                    transform 0.3s var(--ease--out),
+                    background-color 0.3s var(--ease--out),
+                    border-color 0.3s var(--ease--out);
+
+                &:hover {
+                    transform: translateX(6px);
+                    background-color: rgba(255, 241, 199, 0.11);
+                    border-color: rgba(239, 217, 177, 0.32);
+                }
 
                 & i {
-                    padding: 15px;
+                    flex-shrink: 0;
+                    width: 50px;
+                    height: 50px;
                     display: flex;
                     justify-content: center;
                     align-items: center;
                     color: var(--white--font);
                     background: var(--i--background);
-                    border: none;
-                    border-radius: 15px;
-                    font-size: clamp(1.125rem, 0.875rem + 0.6667vw, 1.375rem);
-                    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
-
+                    border: 1px solid rgba(239, 217, 177, 0.25);
+                    border-radius: 14px;
+                    font-size: 1.35rem;
+                    box-shadow: var(--shadow--soft);
                 }
 
                 .beneficts-text {
                     display: flex;
                     flex-direction: column;
-                    gap: 5px;
+                    gap: 0.3rem;
 
                     & strong {
-                        font-size: clamp(1.1875rem, 0.875rem + 0.8333vw, 1.5rem);
+                        font-size: clamp(1.08rem, 1rem + 0.35vw, 1.25rem);
+                        color: var(--background--color3);
                     }
 
                     & p {
-                        font-size: clamp(1.0625rem, 0.875rem + 0.5vw, 1.25rem);
+                        font-size: clamp(0.94rem, 0.9rem + 0.2vw, 1.05rem);
+                        line-height: 1.55;
+                        color: var(--white--font);
+                        opacity: 0.92;
                     }
                 }
             }
@@ -71,10 +120,19 @@
     }
 }
 
-@media(min-width:1200px) {
+@media (min-width: 768px) {
     .beneficts_area {
-        .beneficts_container{
-            width: 50%;
+        .beneficts_container {
+            max-width: 680px;
+        }
+    }
+}
+
+@media (min-width: 1150px) {
+    .beneficts_area {
+        .beneficts_container {
+            width: 58%;
+            max-width: 680px;
         }
     }
 }

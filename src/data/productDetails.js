@@ -1,0 +1,126 @@
+import { img1, img2, img3, img4, img5, img6 } from "../assets/images";
+
+export const productDetails = {
+  "mel-puro-silvestre": {
+    id: "mel-puro-silvestre",
+    name: "Mel Puro Silvestre",
+    category: "Mel Artesanal",
+    price: "R$ 45,00",
+    image: img1,
+    imageAlt: "Pote de vidro com Mel Puro Silvestre da Topaz Honey",
+    paragraphs: [
+      "Nosso Mel Puro Silvestre é coletado de flores silvestres em apiários próprios e de pequenos apicultores parceiros que seguem práticas sustentáveis, respeitando o ciclo natural das abelhas e o equilíbrio da colmeia em cada colheita.",
+      "Fiel à tradição familiar cultivada desde 1985 pela família Papadopoulos, cada lote passa por rigoroso controle de qualidade para preservar a pureza, o aroma floral e o sabor autêntico, sem aditivos artificiais ou conservantes químicos.",
+      "Envasado artesanalmente em vidro especial, mantém intactas suas propriedades naturais, sendo ideal para adoçar o dia a dia de forma equilibrada e saborosa.",
+    ],
+    benefits: [
+      "Mel orgânico 100% natural, livre de conservantes e aditivos artificiais",
+      "Fonte natural de antioxidantes e carboidratos que fornecem energia sustentável",
+      "Origem controlada com rastreabilidade completa desde a colmeia",
+      "Coleta responsável que respeita o ritmo natural das abelhas",
+      "Envase artesanal em vidro especial que preserva sabor e nutrientes",
+    ],
+  },
+  "geleias-artesanais": {
+    id: "geleias-artesanais",
+    name: "Geleias Artesanais",
+    category: "Geleias Naturais",
+    price: "R$ 32,00",
+    image: img2,
+    imageAlt: "Potes de Geleias Artesanais de frutas selecionadas da Topaz Honey",
+    paragraphs: [
+      "Preparadas com receitas tradicionais passadas por gerações, nossas Geleias Artesanais destacam o sabor genuíno de frutas orgânicas e de origem rastreada, em opções clássicas como morango, damasco e frutas vermelhas.",
+      "Com formulação de baixo açúcar e preparo manual em pequenos lotes, preservamos a textura delicada e o frescor natural das frutas sem o uso de conservantes químicos.",
+      "Perfeitas para o café da manhã, lanches da tarde ou harmonizações especiais à mesa, entregando a autenticidade da produção familiar em cada colherada.",
+    ],
+    benefits: [
+      "Sabores tradicionais como morango, damasco e frutas vermelhas",
+      "Preparadas com baixo açúcar para realçar o sabor natural da fruta",
+      "Frutas orgânicas selecionadas com origem rastreada",
+      "Produção artesanal em lotes cuidadosos, sem conservantes químicos",
+      "Envase em vidro especial que conserva aroma e frescor",
+    ],
+  },
+  "mel-com-propolis": {
+    id: "mel-com-propolis",
+    name: "Mel com Própolis",
+    category: "Mel Funcional",
+    price: "R$ 58,00",
+    image: img3,
+    imageAlt: "Pote de Mel com Própolis artesanal da Topaz Honey",
+    paragraphs: [
+      "O Mel com Própolis reúne a pureza do nosso mel artesanal com os benefícios naturais do própolis, criando uma combinação equilibrada, saborosa e tradicionalmente apreciada nos cuidados diários com o bem-estar.",
+      "Cada lote é produzido artesanalmente sob rigorosa seleção e controle de qualidade, mantendo vivas as propriedades antibacterianas e anti-inflamatórias naturais dos ingredientes, sem adição de conservantes.",
+      "Uma escolha especial para quem busca fortalecer a imunidade de maneira natural, unindo o carinho da produção familiar com o melhor da colmeia.",
+    ],
+    benefits: [
+      "Combinação natural de mel puro artesanal com própolis selecionado",
+      "Auxilia no fortalecimento do sistema imunológico no dia a dia",
+      "Rico em propriedades antibacterianas, anti-inflamatórias e antioxidantes naturais",
+      "Produzido sem conservantes ou aditivos artificiais",
+      "Origem controlada e envase cuidadoso em pote de vidro especial",
+    ],
+  },
+  "conservas-naturais": {
+    id: "conservas-naturais",
+    name: "Conservas Naturais",
+    category: "Conservas Artesanais",
+    price: "R$ 38,00",
+    image: img4,
+    imageAlt: "Potes de Conservas Naturais em mel e vinagre artesanal da Topaz Honey",
+    paragraphs: [
+      "Nossas Conservas Naturais combinam cebolas, pimentas e vegetais cuidadosamente selecionados em uma harmonização única de mel puro e vinagre artesanal, inspirada nas raízes mediterrâneas da nossa família adaptadas ao terroir brasileiro.",
+      "Preparadas manualmente sem conservantes químicos, destacam-se pelo equilíbrio agridoce refinado e pela qualidade dos ingredientes de verdade, preservados em vidros especiais.",
+      "São acompanhamentos versáteis para tábuas, entradas e refeições especiais, levando sofisticação artesanal e sabor marcante para a sua mesa.",
+    ],
+    benefits: [
+      "Cebolas, pimentas e vegetais selecionados em mel e vinagre artesanal",
+      "Receitas familiares sem conservantes ou aditivos artificiais",
+      "Equilíbrio artesanal de sabores ideal para acompanhamentos e harmonizações",
+      "Ingredientes de produtores locais e parceiros selecionados",
+      "Envase cuidadoso em vidro especial que preserva textura e aroma",
+    ],
+  },
+  "mel-com-infusoes": {
+    id: "mel-com-infusoes",
+    name: "Mel com Infusões",
+    category: "Sabores Especiais",
+    price: "R$ 52,00",
+    image: img5,
+    imageAlt: "Mel com Infusões aromáticas da Topaz Honey",
+    paragraphs: [
+      "O Mel com Infusões une o mel puro da Topaz Honey a ingredientes aromáticos naturais como lavanda, gengibre e canela, proporcionando perfis sensoriais marcantes para experiências gastronômicas únicas.",
+      "Cada combinação é preparada de forma artesanal, respeitando o tempo natural de infusão para que os aromas se integrem suavemente à doçura equilibrada do mel, sem corantes, essências sintéticas ou conservantes.",
+      "Ideal para chás, sobremesas, receitas criativas ou para degustar puro, revelando todo o cuidado artesanal presente em cada detalhe da nossa produção.",
+    ],
+    benefits: [
+      "Infusões naturais com lavanda, gengibre e canela",
+      "Base de mel puro 100% natural, sem aromatizantes artificiais",
+      "Preparo artesanal em pequenos lotes com controle rigoroso de qualidade",
+      "Versátil para chás, receitas, cafés da manhã e harmonizações especiais",
+      "Preservado em vidro especial para manter o frescor dos aromas naturais",
+    ],
+  },
+  "kits-presenteaveis": {
+    id: "kits-presenteaveis",
+    name: "Kits Presenteáveis",
+    category: "Seleção Especial",
+    price: "R$ 120,00",
+    image: img6,
+    imageAlt: "Kits Presenteáveis com seleção premium de mel e geleias da Topaz Honey",
+    paragraphs: [
+      "Nossos Kits Presenteáveis reúnem uma seleção premium dos nossos méis e geleias artesanais em caixas especiais, pensadas para encantar desde o primeiro olhar até a última degustação.",
+      "Cada detalhe da apresentação reflete a dedicação de três gerações da família Papadopoulos, unindo embalagem especial, curadoria cuidadosa e produtos 100% naturais sem conservantes.",
+      "Uma opção memorável para presentear pessoas queridas em datas comemorativas ou ocasiões especiais, levando tradição, carinho e sabores autênticos para qualquer lugar do Brasil.",
+    ],
+    benefits: [
+      "Seleção premium combinando méis e geleias artesanais da Topaz Honey",
+      "Caixas com embalagem especial, prontas para presentear com elegância",
+      "Produtos 100% naturais, artesanais e livres de conservantes químicos",
+      "Tradição familiar desde 1985 com qualidade e origem controlada",
+      "Ideal para presentear com envio cuidadoso para todo o Brasil",
+    ],
+  },
+};
+
+export default productDetails;
