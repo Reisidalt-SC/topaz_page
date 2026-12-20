@@ -1,10 +1,10 @@
-![Dashboard](./screenshots/h1.png)
+![Landing Page](./screenshots/h1.png)
 
-# Familiar company Landing Page Ptbr vers
+# Landing Page — Empresa Familiar
 
-Study project for a landing page of an family business.
+Projeto de estudo de uma landing page para uma empresa familiar.
 
-## Tech Stack
+## Tecnologias
 
 * React
 * HTML5
@@ -14,17 +14,16 @@ Study project for a landing page of an family business.
 
 ## Status
 
-In development.
+Em desenvolvimento.
 
-## Features
+## Funcionalidades
 
-* Responsive layout
-* Modern design
-* Component-based structure using React
+* Layout responsivo
+* Design moderno
+* Estrutura baseada em componentes com React
 
-## Other screenshots:
+## Outras capturas de tela
 
+![Landing Page](./screenshots/h2.png)
 
-![Dashboard](./screenshots/h2.png)
-
-link: https://reisidalt-sc.github.io/topaz_page/
+Link: https://reisidalt-sc.github.io/topaz_page/
